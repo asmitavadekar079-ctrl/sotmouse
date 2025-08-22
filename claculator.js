@@ -1,0 +1,20 @@
+function calculate() {
+    const num2 = parseFloat(document.getElementById ("num2").value);
+    const operator=document.getElementById("operator").value;
+    const out =document.getElementById("result");
+
+    if(Number.isNaN(num1)|| Number.isNaN(num2)) {
+        out.textContent= "please enter both numbers.";
+        return;
+    }
+    let result;
+    switch(operator) {
+        case "+":result=num1 + num2;break;
+        case "-":result=num1 + num2;break;
+        case "*":result=num1 + num2;break;
+        case "/":result=num1 + num2;break;
+
+
+    }
+     
+}
